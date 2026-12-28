@@ -4,74 +4,90 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CaptureShelf Privacy Policy</title>
-<meta name="description" content="CaptureShelf keeps your screenshots and recordings on your Mac. It sends only anonymous usage numbers.">
-<link rel="icon" href="app-icon.png">
-<link rel="stylesheet" href="style.css">
+<meta name="description" content="CaptureShelf keeps your screenshots and recordings on your device. It sends only anonymous usage numbers.">
+<meta name="theme-color" content="#f9fafb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1d1e23" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="icon-tab.png">
+<link rel="apple-touch-icon" href="icon-rounded.png">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <img src="app-icon.png" alt="CaptureShelf icon">
-    <div>
-      <h1>Privacy Policy</h1>
-      <p>CaptureShelf &middot; Effective 27 November 2026</p>
-    </div>
-  </header>
-  <nav><a href="./">Support</a><a class="on" href="privacy.html">Privacy Policy</a></nav>
+<div class="bar"><div><a class="home" href="./">CaptureShelf</a><a href="./">Support</a><a class="on" aria-current="page" href="privacy.html">Privacy</a></div></div>
+<main>
+  <img class="icon" src="icon-rounded.png" alt="CaptureShelf icon">
+  <h1>Privacy Policy</h1>
+  <p class="date"><span>For Mac, iPhone and iPad</span> <span>Updated 28 December 2026</span></p>
+  <p class="lead">Your screenshots and recordings stay on your device. The only thing CaptureShelf sends is a few anonymous usage numbers.</p>
 
-  <section>
-    <h2>The short version</h2>
-    <p>CaptureShelf keeps your screenshots and recordings on your Mac. The only thing it sends is anonymous usage numbers, described below. It does not sell or share your data.</p>
-  </section>
-
-  <section>
-    <h2>What CaptureShelf does not do</h2>
-    <ul>
-      <li>No accounts or sign-in.</li>
-      <li>No tracking or advertising.</li>
-      <li>No uploading of your screenshots, recordings or copied text.</li>
-    </ul>
-  </section>
+  <ul class="facts">
+    <li><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="10.5" rx="2"/><path d="M7 17h6"/></svg><b>Captures stay with you</b><span>Screenshots, recordings and copied text are never uploaded.</span></li>
+    <li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="6.5" r="3.4"/><path d="M3.5 17c.8-3.3 3.3-5 6.5-5s5.7 1.7 6.5 5"/></svg><b>No account</b><span>No sign-in, no ads, and nothing tied to your name.</span></li>
+    <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16.5V11M10 16.5V4M16 16.5V8"/></svg><b>Anonymous numbers</b><span>Which tools get used, so the right ones get better.</span></li>
+  </ul>
 
   <section>
     <h2>Anonymous usage numbers</h2>
-    <p>To learn which features are useful, CaptureShelf sends small anonymous notes: that the app was used today, which tools were used (for example Screenshot or Recording), roughly how many captures were taken, and trial and purchase steps. Each note carries a random number, the app version and the macOS version.</p>
-    <p>The random number is not linked to your name, email or Apple Account, and it is not used to track you. The notes never include your screenshots, recordings, file names or any text from your screen. They are processed by PostHog, an analytics service.</p>
+    <p>CaptureShelf sends small notes that show which features are useful and how often people come back.</p>
+    <div class="pair">
+      <div>
+        <h3>What a note can say</h3>
+        <ul>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg><span>The app was used today, and how many days since it was first opened</span></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg><span>Which tools were used, like Annotate or Crop</span></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg><span>App version and system version</span></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg><span>On iPhone and iPad: which of the two it is</span></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg><span>On Mac: setup steps, roughly how many captures, the plan (trial, Free or Pro), purchase steps, and where the app was downloaded</span></li>
+        </ul>
+      </div>
+      <div class="never">
+        <h3>What is never in a note</h3>
+        <ul>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg><span>Your screenshots and recordings</span></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg><span>File names</span></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg><span>Text from your screen or pictures</span></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg><span>Your name, email or Apple Account</span></li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg><span>Your location</span></li>
+        </ul>
+      </div>
+    </div>
+    <p>Each note carries a random number made on your device, so two visits from the same device count as one person. It is not linked to who you are, and it is not used to follow you in other apps or websites. The notes go to <a href="https://posthog.com/privacy">PostHog</a>, an analytics service, on its servers in the EU.</p>
   </section>
 
   <section>
-    <h2>Screenshots and recordings</h2>
-    <p>CaptureShelf uses Apple's ScreenCaptureKit to capture only what you choose to capture. macOS asks for Screen Recording permission before any app can see the screen. If you turn on the microphone or system sound for a recording, that audio goes only into the recording on your Mac.</p>
-    <p>Captures are saved on your Mac, in the CaptureShelf folder inside your Pictures folder. Copying text out of a screenshot, editing, blurring and converting all happen on your Mac.</p>
+    <h2>On your Mac</h2>
+    <p>CaptureShelf captures only what you choose to capture. macOS asks for Screen Recording permission before any app can see the screen. If you turn on the microphone or system sound, that audio goes only into the recording on your Mac.</p>
+    <p>Captures are saved in the CaptureShelf folder inside your Pictures folder. Copying text, editing, blurring and converting all happen on your Mac.</p>
+    <p>If you use noise removal, CaptureShelf may download its voice file once. That download sends nothing about you or your captures.</p>
   </section>
 
   <section>
-    <h2>Downloads</h2>
-    <p>If you use noise removal for recordings, CaptureShelf may download its voice model file once. This download sends no information about you or your captures.</p>
+    <h2>On your iPhone and iPad</h2>
+    <p>CaptureShelf sees only the photos, videos and files you choose to add. They are kept inside the app, and copying text, editing, blurring and converting all happen on your device.</p>
+    <p>It adds to your photo library only when you tap Save to Photos.</p>
   </section>
 
   <section>
     <h2>Purchases</h2>
-    <p>Pro is bought through the App Store. Apple handles the payment; CaptureShelf never sees your payment details. Apple's own privacy policy covers App Store purchases.</p>
+    <p>Pro is bought through the App Store. Apple handles the payment, and CaptureShelf never sees your payment details. Apple&rsquo;s own privacy policy covers App Store purchases.</p>
   </section>
 
   <section>
     <h2>Deleting your data</h2>
-    <p>Delete a capture from the Shelf or History, or delete files in the CaptureShelf folder in Pictures. Removing the app and that folder removes everything.</p>
+    <p><b>Mac:</b> delete a capture from the Shelf or History. Removing the app and its folder in Pictures removes all of them.</p>
+    <p><b>iPhone and iPad:</b> a deleted capture goes to Recently Deleted, where you can remove it for good. Deleting the app removes everything it kept.</p>
   </section>
 
   <section>
     <h2>Children</h2>
-    <p>CaptureShelf is a general tool and collects no personal information from anyone, including children.</p>
+    <p>CaptureShelf is a general tool. It collects no personal information from anyone, including children.</p>
   </section>
 
   <section>
-    <h2>Changes and contact</h2>
-    <p>If CaptureShelf ever changes how it handles data, this page will be updated first, with a new date at the top.</p>
-    <p>Questions: <a href="mailto:ariel.fung@icloud.com?subject=CaptureShelf%20privacy">ariel.fung@icloud.com</a></p>
+    <h2>Changes and questions</h2>
+    <p>If CaptureShelf changes how it handles data, this page is updated first, with a new date at the top.</p>
+    <p>Questions? Write to <a href="mailto:ariel.fung@icloud.com?subject=CaptureShelf%20privacy">ariel.fung@icloud.com</a>.</p>
   </section>
-
-  <footer>&copy; 2026 Ariel Fung</footer>
-</div>
+</main>
+<footer><span>&copy; 2026 Ariel Fung</span><a href="./">Support</a></footer>
 </body>
 </html>

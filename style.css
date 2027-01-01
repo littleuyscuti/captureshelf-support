@@ -65,6 +65,16 @@ h1 { margin: 0; font-size: 44px; line-height: 1.1; letter-spacing: -.022em; font
 .date { margin: 12px 0 0; color: var(--soft); font-size: 14px; display: flex; flex-wrap: wrap; column-gap: 16px; }
 .lead { margin: 24px 0 0; font-size: 19px; line-height: 1.5; text-wrap: pretty; }
 
+/* Get the Mac app */
+.get { margin: 24px 0 0; }
+.button {
+  display: inline-block; padding: 12px 24px; border-radius: 12px;
+  background: #0a6fc4; color: #fff; font-size: 16px; font-weight: 600; line-height: 24px; text-decoration: none;
+}
+.button:hover { background: #0b7fe0; }
+.button:focus-visible { border-radius: 12px; }
+.get p { color: var(--soft); font-size: 14px; line-height: 1.5; }
+
 /* The three short facts */
 .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 32px 0 0; padding: 0; list-style: none; }
 .facts li, .pair > div {
@@ -107,6 +117,7 @@ footer a { color: inherit; }
   footer { padding: 24px 16px 40px; }
   h1 { font-size: 34px; }
   .lead { font-size: 17px; margin-top: 16px; }
+  .button { display: block; text-align: center; }
   .facts, .pair { grid-template-columns: 1fr; }
   .facts { margin-top: 24px; }
   .facts li { display: grid; grid-template-columns: 36px 1fr; column-gap: 12px; }

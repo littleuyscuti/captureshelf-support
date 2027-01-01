@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#1d1e23" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/png" href="icon-tab.png">
 <link rel="apple-touch-icon" href="icon-rounded.png">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <div class="bar"><div><a class="home" href="./">CaptureShelf</a><a class="on" aria-current="page" href="./">Support</a><a href="privacy.html">Privacy</a></div></div>
@@ -17,6 +17,22 @@
   <img class="icon" src="icon-rounded.png" alt="CaptureShelf icon">
   <h1>Support</h1>
   <p class="lead">Questions, bugs or ideas? Write to <a href="mailto:ariel.fung@icloud.com?subject=CaptureShelf">ariel.fung@icloud.com</a> and I&rsquo;ll get back to you.</p>
+
+  <div class="get" id="get">
+    <a class="button" href="https://testflight.apple.com/join/vr6KnZ5p">Get CaptureShelf for Mac</a>
+    <p>Opens TestFlight, Apple&rsquo;s app for trying new apps. Needs macOS 14 or later.</p>
+  </div>
+  <script>
+    // On an iPhone or iPad the button sends the link to the Mac: the Mac app can't be installed from there.
+    if (navigator.share && (/iPhone|iPad|iPod|Android/.test(navigator.userAgent) || navigator.maxTouchPoints > 1)) {
+      const button = document.querySelector('#get .button');
+      document.querySelector('#get p').textContent = 'It installs on your Mac. Send yourself the link with AirDrop, then open it there.';
+      button.addEventListener('click', event => {
+        event.preventDefault();
+        navigator.share({ title: 'CaptureShelf for Mac', url: button.href }).catch(() => {});
+      });
+    }
+  </script>
 
   <section>
     <h2>Getting started on Mac</h2>

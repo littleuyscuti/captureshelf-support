@@ -65,16 +65,6 @@ h1 { margin: 0; font-size: 44px; line-height: 1.1; letter-spacing: -.022em; font
 .date { margin: 12px 0 0; color: var(--soft); font-size: 14px; display: flex; flex-wrap: wrap; column-gap: 16px; }
 .lead { margin: 24px 0 0; font-size: 19px; line-height: 1.5; text-wrap: pretty; }
 
-/* Get the Mac app */
-.get { margin: 24px 0 0; }
-.button {
-  display: inline-block; padding: 12px 24px; border-radius: 12px;
-  background: #0a6fc4; color: #fff; font-size: 16px; font-weight: 600; line-height: 24px; text-decoration: none;
-}
-.button:hover { background: #0b7fe0; }
-.button:focus-visible { border-radius: 12px; }
-.get p { color: var(--soft); font-size: 14px; line-height: 1.5; }
-
 /* The three short facts */
 .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 32px 0 0; padding: 0; list-style: none; }
 .facts li, .pair > div {
@@ -107,6 +97,53 @@ ol li::marker { color: var(--soft); }
 .pair svg { flex: none; width: 16px; height: 16px; margin-top: 2px; color: var(--accent); }
 .pair .never svg { color: var(--soft); }
 
+/* Support: the two apps */
+.defs { position: absolute; }
+.apps, .topics { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.apps { margin: 32px 0 0; }
+.app, .topic, .write { background: var(--card); border: 1px solid var(--rim); border-radius: 12px; box-shadow: var(--shade); }
+.app { overflow: hidden; }
+.art { overflow: hidden; height: 184px; display: flex; justify-content: center; background: linear-gradient(#e3edf7, #f3f7fb); border-bottom: 1px solid var(--line); }
+.art svg { stroke: none; flex: none; }
+.laptop { width: 236px; margin-top: 24px; align-self: flex-start; }
+.phone { width: 116px; margin-top: 24px; align-self: flex-start; }
+.about { padding: 16px; }
+.about h2 { margin: 0; font-size: 22px; }
+.about p { margin: 0 0 16px; color: var(--soft); font-size: 14px; }
+.button {
+  display: block; padding: 12px 16px; border-radius: 12px; text-align: center;
+  background: #0a6fc4; color: #fff; font-size: 16px; font-weight: 600; line-height: 24px; text-decoration: none;
+}
+.button:hover { background: #0b7fe0; }
+.button:focus-visible { border-radius: 12px; }
+.button.soon, .button.soon:hover { background: var(--line); color: var(--soft); }
+
+/* Support: the three steps, joined like the app's own */
+main .start { padding: 48px 0; border: 0; margin: 0; }
+.start ol { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 16px 0 0; padding: 0; list-style: none; counter-reset: step; }
+.start li { position: relative; margin: 0; padding: 0; counter-increment: step; }
+.start li::before {
+  content: counter(step); display: block; width: 32px; height: 32px; margin: 0 0 12px; border-radius: 50%;
+  background: #0a6fc4; color: #fff; font-size: 16px; font-weight: 600; line-height: 32px; text-align: center;
+}
+.start li:not(:last-child)::after { content: ""; position: absolute; top: 15px; left: 44px; right: -4px; height: 2px; border-radius: 1px; background: var(--rim); }
+.start b { display: block; font-weight: 600; }
+.start span { display: block; color: var(--soft); font-size: 14px; line-height: 1.5; text-wrap: pretty; }
+
+/* Support: the answers */
+main .topic { margin: 0; padding: 16px; border: 1px solid var(--rim); }
+.topic > svg { display: block; width: 36px; height: 36px; padding: 8px; border-radius: 8px; background: var(--tint); color: var(--accent); }
+.topic h2 { margin: 12px 0 0; font-size: 16px; font-weight: 600; letter-spacing: 0; }
+.topic p, .topic ol { margin: 4px 0 0; color: var(--soft); font-size: 14px; line-height: 1.5; }
+.topic p + p { margin-top: 8px; }
+.topic b { color: var(--text); font-weight: 600; }
+.topic ol { padding-left: 18px; }
+.write { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin: 16px 0 0; padding: 16px; }
+.write h2 { margin: 0; font-size: 16px; font-weight: 600; letter-spacing: 0; }
+.write p { margin: 4px 0 0; color: var(--soft); font-size: 14px; line-height: 1.5; }
+.write .button { flex: none; min-width: 148px; }
+@media (prefers-color-scheme: dark) { .art { background: linear-gradient(#2b3542, #262b33); } }
+
 footer { max-width: 728px; margin: 0 auto; padding: 24px; display: flex; justify-content: space-between; gap: 24px; color: var(--soft); font-size: 14px; }
 footer a { color: inherit; }
 
@@ -117,7 +154,6 @@ footer a { color: inherit; }
   footer { padding: 24px 16px 40px; }
   h1 { font-size: 34px; }
   .lead { font-size: 17px; margin-top: 16px; }
-  .button { display: block; text-align: center; }
   .facts, .pair { grid-template-columns: 1fr; }
   .facts { margin-top: 24px; }
   .facts li { display: grid; grid-template-columns: 36px 1fr; column-gap: 12px; }
@@ -125,4 +161,14 @@ footer a { color: inherit; }
   .facts b { margin-top: 0; }
   section { padding: 24px 0; }
   h2 { font-size: 20px; }
+  .apps, .topics { grid-template-columns: 1fr; gap: 12px; }
+  .apps { margin-top: 24px; }
+  main .start { padding: 32px 0; }
+  .start ol { grid-template-columns: 1fr; gap: 20px; }
+  .start li { padding-left: 48px; }
+  .start li::before { position: absolute; left: 0; top: 0; }
+  .start li:not(:last-child)::after { top: 38px; bottom: -14px; left: 15px; right: auto; width: 2px; height: auto; }
+  .topic h2, .write h2 { font-size: 16px; }
+  .write { display: block; margin-top: 12px; }
+  .write .button { margin-top: 16px; }
 }
